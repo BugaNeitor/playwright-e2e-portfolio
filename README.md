@@ -2,11 +2,13 @@
 
 [![Playwright Tests](https://github.com/BugaNeitor/playwright-e2e-portfolio/actions/workflows/playwright.yml/badge.svg)](https://github.com/BugaNeitor/playwright-e2e-portfolio/actions/workflows/playwright.yml)
 
-Framework de automatización **E2E y de API** con **Playwright + TypeScript**, armado como lo armaría en un equipo real: Page Object Model, fixtures, sesión reutilizable, tests de API con validación de contratos, ejecución cross-browser y CI en GitHub Actions con el reporte publicado.
+Portfolio de QA con dos partes: **testing manual** (plan de pruebas, casos, sesión exploratoria y reportes de bugs) y un framework de automatización **E2E y de API** con **Playwright + TypeScript**, armado como lo armaría en un equipo real: Page Object Model, fixtures, sesión reutilizable, tests de API con validación de contratos, ejecución cross-browser y CI en GitHub Actions con el reporte publicado.
+
+🧪 **QA manual:** [plan, 22 casos de prueba, sesión exploratoria y 6 bugs reportados con evidencia](manual-testing/)
 
 📊 **Último reporte de ejecución:** https://buganeitor.github.io/playwright-e2e-portfolio/
 
-> **EN:** End-to-end and API test automation framework built with Playwright + TypeScript (Page Object Model, custom fixtures, reusable auth state, Zod contract testing, cross-browser runs and GitHub Actions CI with a published HTML report).
+> **EN:** QA portfolio: manual testing (test plan, test case matrix, exploratory session and 6 bug reports with evidence) plus an end-to-end and API test automation framework built with Playwright + TypeScript (Page Object Model, custom fixtures, reusable auth state, Zod contract testing, cross-browser runs and GitHub Actions CI with a published HTML report).
 
 ---
 
@@ -15,6 +17,7 @@ Framework de automatización **E2E y de API** con **Playwright + TypeScript**, a
 | Suite | Aplicación | Qué cubre |
 |---|---|---|
 | `tests/e2e` | [Sauce Demo](https://www.saucedemo.com) (tienda de práctica) | Login (válido, bloqueado y particiones inválidas), orden del catálogo por nombre y precio, carrito, compra de punta a punta con **validación de totales**, campos obligatorios del checkout, persistencia del carrito, intercepción de red |
+| `manual-testing` | Sauce Demo | Plan de pruebas, matriz de 22 casos (con qué test automatizado cubre cada uno), sesión exploratoria con los usuarios "con fallas" del sitio y **6 reportes de bugs** con pasos, severidad y capturas |
 | `tests/api` | [Restful Booker](https://restful-booker.herokuapp.com/apidoc) | CRUD completo de reservas, autenticación por token, búsqueda, **contratos JSON con Zod** y casos negativos (403, 404, credenciales inválidas) |
 
 Se ejecuta en **Chromium y Firefox**, y los tests marcados `@smoke` también en **emulación mobile** (Pixel 7).
